@@ -12,6 +12,7 @@
 | 2 | Nguyễn Văn Tường |
 | 3 | Nguyễn Minh Trí |
 | 4 | Nghiêm Đình Tùng |
+| 5 | Nghiêm Công Lợi |
 
 ---
 
